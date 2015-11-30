@@ -1,1 +1,1 @@
-[Getting Started(Korean)]
+[[Getting Started(Korean)]]
