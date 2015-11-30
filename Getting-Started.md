@@ -62,7 +62,7 @@
 10. Apply duality
    >a) Select a component(CellSpace, CellSpaceBoundary, State, Transition) to apply duality.
 
-   >b) Click left mouse button and choose Duality, and select corresponding component(CellSpace - State, CellSpaceBoundary - Transition).
+   >b) Click right mouse button and choose Duality, and select corresponding component(CellSpace - State, CellSpaceBoundary - Transition).
 
 11. Create new InterLayerConnection
    >a) Choose Edit - Create Item menu and click InterLayerConnection command.
