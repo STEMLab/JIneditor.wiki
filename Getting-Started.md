@@ -1,5 +1,6 @@
 1. Create new project
    >Run JInedit
+
    >Choose File menu and click New command to create new project.
 
 2. Create new floor property
@@ -41,7 +42,7 @@
 
    >Add two points on wall of CellSpace to create a door.
 
-   >- In this version, there is a problem which doors can be only created on exactly horizontal or vertical wall.
+   >- In this version, there is a problem which door can be only created on exactly horizontal or vertical wall.
 
 8. Create new State
    >a) Choose Edit - Create Item menu and click state command or click State Button on toolbar.
