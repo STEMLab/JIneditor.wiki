@@ -3,26 +3,26 @@
 
 
 2. 층 정보 생성
-   >a) File - Building Property - FLoor를 선택하여 Dilaog를 실행합니다.
+   >a) File - Building Property - Floor를 선택합니다.
 
    >b) New버튼을 선택하여 새로운 층의 정보를 생성할 수 있습니다.
 
    >c) 층의 이름, 2개의 기준점과 바닥, 천장, 문의 높이, Floor Plan 이미지를 입력하여 생성을 완료합니다.
 
 3. 층 변경
-   >Tool의 오른쪽 위에 있는 콤보박스에서 다른 층으로 변경할 수 있습니다.
+   >Toolbar의 오른쪽 위에 있는 콤보박스에서 다른 층으로 변경할 수 있습니다.
 
 4. SpaceLayer 생성
-   >a) Edit - SpaceLayers를 선택하여 Dialog를 실행합니다.
+   >a) Edit - SpaceLayers를 선택합니다.
 
    >b) New버튼을 선택하여 새로운 SpaceLayer를 생성할 수 있습니다.
 
 
 5. SpaceLayer 변경
-   >Tool의 위쪽에서 중간에 있는 콤보박스를 선택하여 SpaceLayer를 변경할 수 있습니다.
+   >Toolbar의 위쪽 중간에 있는 콤보박스를 선택하여 SpaceLayer를 변경할 수 있습니다.
 
 6. CellSpace 생성
-   >Edit - Create Item - CellSpace 또는 CellSpace 버튼을 선택합니다.
+   >Edit - Create Item - CellSpace 또는 Toolbar의 CellSpace 버튼을 선택합니다.
 
    >a) 2개의 점을 먼저 마우스 왼쪽버튼으로 추가합니다.
 
@@ -33,21 +33,21 @@
    >d) Enter키를 눌러 CellSpace 생성을 완료합니다.
 
 7. 문(CellSpaceBoundary) 생성
-   >Edit - Create Item - Door(CellSpaceBoundary) 또는 Door(CellSpace)버튼을 선택합니다.
+   >Edit - Create Item - Door(CellSpaceBoundary) 또는 Toolbar의 Door(CellSpace)버튼을 선택합니다.
 
    >문을 생성할 벽에 2개의 점을 추가합니다.
 
    >- 현재 버전에서는 벽의 기하가 정확히 수직이거나 수평선일 경우에만 문이 생성되는 문제점이 있습니다.
 
 8. State 생성
-   >Edit - Create Item - State 또는 State 버튼을 선택합니다.
+   >Edit - Create Item - State 또는 Toolbar의 State 버튼을 선택합니다.
 
    >a) 마우스 왼쪽 버튼으로 State를 추가합니다.
 
    >b) Esc 버튼을 눌러 State 생성을 종료합니다.
 
 9. Transition 생성
-   >Edit - Create Item - Transition 또는 Transition 버튼을 선택합니다.
+   >Edit - Create Item - Transition 또는 Toolbar의 Transition 버튼을 선택합니다.
 
    >a) 2개의 State를 선택하여 Transition을 생성합니다.
 
