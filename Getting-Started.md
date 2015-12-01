@@ -42,7 +42,7 @@
 
    >Add two points on wall of CellSpace to create a door.
 
-   >- In this version, there is a problem which door can be only created on exactly horizontal or vertical wall.
+   >- In this version, there is a problem which CellSpaceBoundary of a door or wall can be only created on exactly horizontal or vertical wall.
 
 8. Create new State
    >a) Choose Edit - Create Item menu and click state command or click State Button on toolbar.
